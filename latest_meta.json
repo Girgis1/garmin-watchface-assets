@@ -2,13 +2,13 @@
   "cinematic_group": null,
   "cinematic_key": null,
   "cinematic_title": null,
-  "data_summary": "ACTIVITY -90% | 7 COMPLETE DAYS VS PRIOR 7",
-  "expires_at": "2026-11-30T05:40:24+11:00",
-  "kind": "none",
-  "label": "",
-  "lane": "weekly",
-  "published_at": "2026-11-29T23:40:24+11:00",
-  "title": "ACTIVITY -90%",
-  "topic_key": "briefing_weekly_intensity_load",
-  "url": ""
+  "data_summary": "TODAY 21C HIGH | LOW 16C \u00b7 NORTH SYDNEY",
+  "expires_at": "2026-11-30T14:00:48+11:00",
+  "kind": "weather",
+  "label": "OPEN WEATHER",
+  "lane": "weather",
+  "published_at": "2026-11-30T08:00:48+11:00",
+  "title": "TODAY 21C HIGH",
+  "topic_key": "briefing_daily_outlook",
+  "url": "https://www.google.com/search?q=North+Sydney+weather"
 }
