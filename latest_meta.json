@@ -2,13 +2,13 @@
   "cinematic_group": null,
   "cinematic_key": null,
   "cinematic_title": null,
-  "data_summary": "RHR AND HRV | INVERSE TREND \u00b7 28 DAYS",
-  "expires_at": "2026-12-01T01:40:34+11:00",
+  "data_summary": "RECENT HRV | AVG 73 MS \u00b7 7 READINGS",
+  "expires_at": "2026-12-01T02:40:36+11:00",
   "kind": "none",
   "label": "",
   "lane": "recovery",
-  "published_at": "2026-11-30T19:40:34+11:00",
-  "title": "RHR AND HRV",
-  "topic_key": "briefing_rhr_hrv_relationship",
+  "published_at": "2026-11-30T20:40:36+11:00",
+  "title": "RECENT HRV",
+  "topic_key": "briefing_weekly_hrv_trend",
   "url": ""
 }
