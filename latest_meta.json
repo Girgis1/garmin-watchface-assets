@@ -2,13 +2,13 @@
   "cinematic_group": null,
   "cinematic_key": null,
   "cinematic_title": null,
-  "data_summary": "SUNRISE 05:37 | NORTH SYDNEY",
-  "expires_at": "2026-12-02T00:40:55+11:00",
+  "data_summary": "SUNSET 19:51 | NORTH SYDNEY",
+  "expires_at": "2026-12-02T01:20:59+11:00",
   "kind": "none",
   "label": "",
   "lane": "daylight",
-  "published_at": "2026-12-01T18:40:55+11:00",
-  "title": "SUNRISE 05:37",
-  "topic_key": "briefing_sunrise",
+  "published_at": "2026-12-01T19:20:59+11:00",
+  "title": "SUNSET 19:51",
+  "topic_key": "briefing_sunset",
   "url": ""
 }
