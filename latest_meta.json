@@ -2,13 +2,13 @@
   "cinematic_group": null,
   "cinematic_key": null,
   "cinematic_title": null,
-  "data_summary": "TODAY 30C HIGH | LOW 17C \u00b7 NORTH SYDNEY",
-  "expires_at": "2026-12-02T16:20:41+11:00",
-  "kind": "weather",
-  "label": "OPEN WEATHER",
-  "lane": "weather",
-  "published_at": "2026-12-02T10:20:41+11:00",
-  "title": "TODAY 30C HIGH",
-  "topic_key": "briefing_daily_outlook",
-  "url": "https://www.google.com/search?q=North+Sydney+weather"
+  "data_summary": "SLEEP DOWN 29M | THIS WEEK VS LAST",
+  "expires_at": "2026-12-02T16:40:43+11:00",
+  "kind": "none",
+  "label": "",
+  "lane": "weekly",
+  "published_at": "2026-12-02T10:40:43+11:00",
+  "title": "SLEEP DOWN 29M",
+  "topic_key": "briefing_weekly_sleep_trend",
+  "url": ""
 }
