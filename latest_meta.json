@@ -2,13 +2,13 @@
   "cinematic_group": null,
   "cinematic_key": null,
   "cinematic_title": null,
-  "data_summary": "SLEEP DOWN 29M | THIS WEEK VS LAST",
-  "expires_at": "2026-12-02T20:40:57+11:00",
+  "data_summary": "ACTIVITY -90% | 7 COMPLETE DAYS VS PRIOR 7",
+  "expires_at": "2026-12-02T21:00:58+11:00",
   "kind": "none",
   "label": "",
   "lane": "weekly",
-  "published_at": "2026-12-02T14:40:57+11:00",
-  "title": "SLEEP DOWN 29M",
-  "topic_key": "briefing_weekly_sleep_trend",
+  "published_at": "2026-12-02T15:00:58+11:00",
+  "title": "ACTIVITY -90%",
+  "topic_key": "briefing_weekly_intensity_load",
   "url": ""
 }
