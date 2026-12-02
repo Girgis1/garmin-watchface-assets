@@ -2,13 +2,13 @@
   "cinematic_group": null,
   "cinematic_key": null,
   "cinematic_title": null,
-  "data_summary": "SUNRISE 05:37 | NORTH SYDNEY",
-  "expires_at": "2026-12-03T05:40:27+11:00",
-  "kind": "none",
-  "label": "",
-  "lane": "daylight",
-  "published_at": "2026-12-02T23:40:27+11:00",
-  "title": "SUNRISE 05:37",
-  "topic_key": "briefing_sunrise",
-  "url": ""
+  "data_summary": "TODAY 37C HIGH | LOW 23C \u00b7 NORTH SYDNEY",
+  "expires_at": "2026-12-03T06:00:28+11:00",
+  "kind": "weather",
+  "label": "OPEN WEATHER",
+  "lane": "weather",
+  "published_at": "2026-12-03T00:00:28+11:00",
+  "title": "TODAY 37C HIGH",
+  "topic_key": "briefing_daily_outlook",
+  "url": "https://www.google.com/search?q=North+Sydney+weather"
 }
