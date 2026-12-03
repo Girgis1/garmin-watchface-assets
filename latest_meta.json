@@ -2,13 +2,13 @@
   "cinematic_group": null,
   "cinematic_key": null,
   "cinematic_title": null,
-  "data_summary": "SLEEP NEED INCREASED | GARMIN: 7 OF 14 NIGHTS",
-  "expires_at": "2026-12-04T16:20:23+11:00",
+  "data_summary": "SLEEP 6H 54M | 45M ABOVE USUAL",
+  "expires_at": "2026-12-04T16:40:24+11:00",
   "kind": "none",
   "label": "",
   "lane": "sleep",
-  "published_at": "2026-12-04T10:20:23+11:00",
-  "title": "SLEEP NEED INCREASED",
-  "topic_key": "briefing_sleep_need_increased_frequency",
+  "published_at": "2026-12-04T10:40:24+11:00",
+  "title": "SLEEP 6H 54M",
+  "topic_key": "briefing_sleep_vs_4w",
   "url": ""
 }
