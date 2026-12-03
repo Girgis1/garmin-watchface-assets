@@ -2,13 +2,13 @@
   "cinematic_group": null,
   "cinematic_key": null,
   "cinematic_title": null,
-  "data_summary": "BRINGING DOTS TO MORE PEOPLE IN CHATGPT | OFFICIAL OPENAI UPDATE",
-  "expires_at": "2026-12-04T00:00:24+11:00",
-  "kind": "news",
-  "label": "OPEN STORY",
-  "lane": "news",
-  "published_at": "2026-12-03T18:00:24+11:00",
-  "title": "BRINGING DOTS TO MORE PEOPLE IN CHATGPT",
-  "topic_key": "briefing_news_450d44d077dd189b3213",
-  "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+  "data_summary": "TOMORROW 39C HIGH | LOW 21C \u00b7 NORTH SYDNEY",
+  "expires_at": "2026-12-04T00:20:25+11:00",
+  "kind": "weather",
+  "label": "OPEN WEATHER",
+  "lane": "weather",
+  "published_at": "2026-12-03T18:20:25+11:00",
+  "title": "TOMORROW 39C HIGH",
+  "topic_key": "briefing_daily_outlook",
+  "url": "https://www.google.com/search?q=North+Sydney+weather"
 }
