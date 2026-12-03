@@ -2,13 +2,13 @@
   "cinematic_group": null,
   "cinematic_key": null,
   "cinematic_title": null,
-  "data_summary": "WAKE ENERGY TREND | 79 TO 39 \u00b7 12 READINGS",
-  "expires_at": "2026-12-03T19:20:07+11:00",
-  "kind": "none",
-  "label": "",
-  "lane": "energy",
-  "published_at": "2026-12-03T13:20:07+11:00",
-  "title": "WAKE ENERGY TREND",
-  "topic_key": "briefing_body_battery_14d_trend",
-  "url": ""
+  "data_summary": "BRINGING DOTS TO MORE PEOPLE IN CHATGPT | OFFICIAL OPENAI UPDATE",
+  "expires_at": "2026-12-03T19:40:08+11:00",
+  "kind": "news",
+  "label": "OPEN STORY",
+  "lane": "news",
+  "published_at": "2026-12-03T13:40:08+11:00",
+  "title": "BRINGING DOTS TO MORE PEOPLE IN CHATGPT",
+  "topic_key": "briefing_news_450d44d077dd189b3213",
+  "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
 }
