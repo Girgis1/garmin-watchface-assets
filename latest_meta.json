@@ -2,13 +2,13 @@
   "cinematic_group": null,
   "cinematic_key": null,
   "cinematic_title": null,
-  "data_summary": "SUNRISE 05:37 | NORTH SYDNEY",
-  "expires_at": "2026-12-03T23:40:23+11:00",
-  "kind": "none",
-  "label": "",
-  "lane": "daylight",
-  "published_at": "2026-12-03T17:40:23+11:00",
-  "title": "SUNRISE 05:37",
-  "topic_key": "briefing_sunrise",
-  "url": ""
+  "data_summary": "BRINGING DOTS TO MORE PEOPLE IN CHATGPT | OFFICIAL OPENAI UPDATE",
+  "expires_at": "2026-12-04T00:00:24+11:00",
+  "kind": "news",
+  "label": "OPEN STORY",
+  "lane": "news",
+  "published_at": "2026-12-03T18:00:24+11:00",
+  "title": "BRINGING DOTS TO MORE PEOPLE IN CHATGPT",
+  "topic_key": "briefing_news_450d44d077dd189b3213",
+  "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
 }
