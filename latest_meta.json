@@ -2,13 +2,13 @@
   "cinematic_group": null,
   "cinematic_key": null,
   "cinematic_title": null,
-  "data_summary": "37C NEXT HOUR | RAIN 50% \u00b7 0 MM",
-  "expires_at": "2026-12-05T00:40:50+11:00",
-  "kind": "weather",
-  "label": "OPEN WEATHER",
-  "lane": "weather",
-  "published_at": "2026-12-04T18:40:50+11:00",
-  "title": "37C NEXT HOUR",
-  "topic_key": "briefing_temperature",
-  "url": "https://www.google.com/search?q=North+Sydney+weather"
+  "data_summary": "WAKE ENERGY TREND | 86 TO 70 \u00b7 12 READINGS",
+  "expires_at": "2026-12-05T01:20:52+11:00",
+  "kind": "none",
+  "label": "",
+  "lane": "energy",
+  "published_at": "2026-12-04T19:20:52+11:00",
+  "title": "WAKE ENERGY TREND",
+  "topic_key": "briefing_body_battery_14d_trend",
+  "url": ""
 }
