@@ -2,13 +2,13 @@
   "cinematic_group": null,
   "cinematic_key": null,
   "cinematic_title": null,
-  "data_summary": "DRIER FROM 8PM | NORTH SYDNEY \u00b7 FORECAST",
-  "expires_at": "2026-12-05T00:00:50+11:00",
+  "data_summary": "TOMORROW 26C HIGH | LOW 20C \u00b7 NORTH SYDNEY",
+  "expires_at": "2026-12-05T00:20:50+11:00",
   "kind": "weather",
   "label": "OPEN WEATHER",
   "lane": "weather",
-  "published_at": "2026-12-04T18:00:50+11:00",
-  "title": "DRIER FROM 8PM",
-  "topic_key": "briefing_dry_window",
+  "published_at": "2026-12-04T18:20:50+11:00",
+  "title": "TOMORROW 26C HIGH",
+  "topic_key": "briefing_daily_outlook",
   "url": "https://www.google.com/search?q=North+Sydney+weather"
 }
