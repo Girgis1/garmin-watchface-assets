@@ -2,13 +2,13 @@
   "cinematic_group": null,
   "cinematic_key": null,
   "cinematic_title": null,
-  "data_summary": "RECENT HRV | AVG 70 MS \u00b7 7 READINGS",
-  "expires_at": "2026-12-04T21:00:40+11:00",
-  "kind": "none",
-  "label": "",
-  "lane": "recovery",
-  "published_at": "2026-12-04T15:00:40+11:00",
-  "title": "RECENT HRV",
-  "topic_key": "briefing_weekly_hrv_trend",
-  "url": ""
+  "data_summary": "RAIN 69% | NEXT HOUR \u00b7 0.4 MM",
+  "expires_at": "2026-12-04T22:00:44+11:00",
+  "kind": "weather",
+  "label": "OPEN WEATHER",
+  "lane": "weather",
+  "published_at": "2026-12-04T16:00:44+11:00",
+  "title": "RAIN 69%",
+  "topic_key": "briefing_rain",
+  "url": "https://www.google.com/search?q=North+Sydney+weather"
 }
