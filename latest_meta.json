@@ -2,13 +2,13 @@
   "cinematic_group": null,
   "cinematic_key": null,
   "cinematic_title": null,
-  "data_summary": "WAKE ENERGY TREND | 70 TO 57 \u00b7 12 READINGS",
-  "expires_at": "2026-12-05T16:20:00+11:00",
+  "data_summary": "BEST EVENING BB 36 | IN 28 COMPLETE DAYS",
+  "expires_at": "2026-12-05T17:20:03+11:00",
   "kind": "none",
   "label": "",
   "lane": "energy",
-  "published_at": "2026-12-05T10:20:00+11:00",
-  "title": "WAKE ENERGY TREND",
-  "topic_key": "briefing_body_battery_14d_trend",
+  "published_at": "2026-12-05T11:20:03+11:00",
+  "title": "BEST EVENING BB 36",
+  "topic_key": "briefing_body_battery_recovery_ceiling",
   "url": ""
 }
