@@ -2,13 +2,13 @@
   "cinematic_group": null,
   "cinematic_key": null,
   "cinematic_title": null,
-  "data_summary": "TOMORROW 26C HIGH | LOW 17C \u00b7 NORTH SYDNEY",
-  "expires_at": "2026-12-10T04:20:46+11:00",
-  "kind": "weather",
-  "label": "OPEN WEATHER",
-  "lane": "weather",
-  "published_at": "2026-12-09T22:20:46+11:00",
-  "title": "TOMORROW 26C HIGH",
-  "topic_key": "briefing_daily_outlook",
-  "url": "https://www.google.com/search?q=North+Sydney+weather"
+  "data_summary": "PUSH-UPS 8,085 | LEFT \u00b7 352/DAY TO NEW YEAR",
+  "expires_at": "2026-12-10T04:40:47+11:00",
+  "kind": "none",
+  "label": "",
+  "lane": "pushups",
+  "published_at": "2026-12-09T22:40:47+11:00",
+  "title": "PUSH-UPS 8,085",
+  "topic_key": "briefing_pushups",
+  "url": ""
 }
