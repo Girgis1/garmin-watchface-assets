@@ -2,13 +2,13 @@
   "cinematic_group": null,
   "cinematic_key": null,
   "cinematic_title": null,
-  "data_summary": "20C NEXT HOUR | RAIN 0% \u00b7 0 MM",
-  "expires_at": "2026-12-11T06:00:16+11:00",
-  "kind": "weather",
-  "label": "OPEN WEATHER",
-  "lane": "weather",
-  "published_at": "2026-12-11T00:00:16+11:00",
-  "title": "20C NEXT HOUR",
-  "topic_key": "briefing_temperature",
-  "url": "https://www.google.com/search?q=North+Sydney+weather"
+  "data_summary": "PUSH-UPS 8,055 | LEFT \u00b7 384/DAY TO NEW YEAR",
+  "expires_at": "2026-12-11T14:00:45+11:00",
+  "kind": "none",
+  "label": "",
+  "lane": "pushups",
+  "published_at": "2026-12-11T08:00:45+11:00",
+  "title": "PUSH-UPS 8,055",
+  "topic_key": "briefing_pushups",
+  "url": ""
 }
