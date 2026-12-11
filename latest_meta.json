@@ -2,13 +2,13 @@
   "cinematic_group": null,
   "cinematic_key": null,
   "cinematic_title": null,
-  "data_summary": "26C NEXT HOUR | RAIN 0% \u00b7 0 MM",
-  "expires_at": "2026-12-11T23:20:13+11:00",
-  "kind": "weather",
-  "label": "OPEN WEATHER",
-  "lane": "weather",
-  "published_at": "2026-12-11T17:20:13+11:00",
-  "title": "26C NEXT HOUR",
-  "topic_key": "briefing_temperature",
-  "url": "https://www.google.com/search?q=North+Sydney+weather"
+  "data_summary": "SUNSET 19:59 | NORTH SYDNEY",
+  "expires_at": "2026-12-12T00:20:15+11:00",
+  "kind": "none",
+  "label": "",
+  "lane": "daylight",
+  "published_at": "2026-12-11T18:20:15+11:00",
+  "title": "SUNSET 19:59",
+  "topic_key": "briefing_sunset",
+  "url": ""
 }
