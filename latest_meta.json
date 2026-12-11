@@ -2,13 +2,13 @@
   "cinematic_group": null,
   "cinematic_key": null,
   "cinematic_title": null,
-  "data_summary": "LOW EVENING ENERGY | BB UNDER 20 ON 19 OF 28 DAYS",
-  "expires_at": "2026-12-12T05:00:31+11:00",
-  "kind": "none",
-  "label": "",
-  "lane": "energy",
-  "published_at": "2026-12-11T23:00:31+11:00",
-  "title": "LOW EVENING ENERGY",
-  "topic_key": "briefing_low_body_battery_frequency",
-  "url": ""
+  "data_summary": "TODAY 27C HIGH | LOW 21C \u00b7 NORTH SYDNEY",
+  "expires_at": "2026-12-12T06:00:33+11:00",
+  "kind": "weather",
+  "label": "OPEN WEATHER",
+  "lane": "weather",
+  "published_at": "2026-12-12T00:00:33+11:00",
+  "title": "TODAY 27C HIGH",
+  "topic_key": "briefing_daily_outlook",
+  "url": "https://www.google.com/search?q=North+Sydney+weather"
 }
