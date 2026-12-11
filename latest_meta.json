@@ -2,13 +2,13 @@
   "cinematic_group": null,
   "cinematic_key": null,
   "cinematic_title": null,
-  "data_summary": "TOMORROW 27C HIGH | LOW 21C \u00b7 NORTH SYDNEY",
-  "expires_at": "2026-12-12T04:00:26+11:00",
+  "data_summary": "22C NEXT HOUR | RAIN 0% \u00b7 0 MM",
+  "expires_at": "2026-12-12T04:40:29+11:00",
   "kind": "weather",
   "label": "OPEN WEATHER",
   "lane": "weather",
-  "published_at": "2026-12-11T22:00:26+11:00",
-  "title": "TOMORROW 27C HIGH",
-  "topic_key": "briefing_daily_outlook",
+  "published_at": "2026-12-11T22:40:29+11:00",
+  "title": "22C NEXT HOUR",
+  "topic_key": "briefing_temperature",
   "url": "https://www.google.com/search?q=North+Sydney+weather"
 }
