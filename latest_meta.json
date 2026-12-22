@@ -2,13 +2,13 @@
   "cinematic_group": null,
   "cinematic_key": null,
   "cinematic_title": null,
-  "data_summary": "INTRODUCING OPENAI VOYAGER | OFFICIAL OPENAI UPDATE",
-  "expires_at": "2026-12-22T18:00:25+11:00",
-  "kind": "news",
-  "label": "OPEN STORY",
-  "lane": "news",
-  "published_at": "2026-12-22T12:00:25+11:00",
-  "title": "INTRODUCING OPENAI VOYAGER",
-  "topic_key": "briefing_news_2612bc6d0cfd544954d8",
-  "url": "https://openai.com/index/voyager"
+  "data_summary": "PUSH-UPS 8,040 | LEFT \u00b7 804/DAY TO NEW YEAR",
+  "expires_at": "2026-12-22T18:40:27+11:00",
+  "kind": "none",
+  "label": "",
+  "lane": "pushups",
+  "published_at": "2026-12-22T12:40:27+11:00",
+  "title": "PUSH-UPS 8,040",
+  "topic_key": "briefing_pushups",
+  "url": ""
 }
